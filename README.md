@@ -34,4 +34,4 @@ Para atualizar textos, projetos e links, basta editar `js/data.js`.
 ---
 Os projetos do estágio são apresentados com dados e nomes anonimizados.
 
-_Última atualização: 03/12/2026: descrição do estágio em Infraestrutura de TI alinhada ao certificado._
+_Última atualização: 03/12/2026: certificado de Python (Banco de Dados, ETL e Automação Web) e ajustes de competências._

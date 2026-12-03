@@ -997,6 +997,7 @@ window.PORTFOLIO = {
 
   certificacoes: {
     cursos: [
+      { nome: "Python Banco de Dados, ETL Avançado e Automação Web", orgao: "Udemy, Edmilson Alves dos Santos", situacao: "Concluído em 03/12/2026 (17 h)", link: "https://ude.my/UC-8780e087-f5d2-4e17-9bf0-ad7f713e6b2c", imagem: "assets/img/certificados/python-banco-dados-udemy.jpg" },
       { nome: "Power Automate: Curso Completo", orgao: "Udemy, Ricardo Pacheco", situacao: "Concluído em 24/11/2026 (17,5 h)", link: "https://ude.my/UC-cc62bbc0-4052-4c95-8d14-fa522c24e06a", imagem: "assets/img/certificados/power-automate-udemy.jpg" },
       { nome: "Tratativas de Dados no Excel via Power Query", orgao: "Udemy, Pedro Henrique Franco", situacao: "Concluído em 24/11/2026 (4,5 h)", link: "https://ude.my/UC-502f6023-c5da-446e-904f-76d8eee0ed4c", imagem: "assets/img/certificados/power-query-udemy.jpg" },
       { nome: "Automação SAP com Excel VBA e GUI Scripting: Do 0 ao Expert", orgao: "Udemy, Edmauro Américo Américo", situacao: "Concluído em 09/11/2026 (4,5 h)", link: "https://ude.my/UC-bac29f20-8e3e-4c61-a1ff-a694930bb367", imagem: "assets/img/certificado-sap-vba.jpg" },
@@ -1068,11 +1069,11 @@ window.PORTFOLIO = {
       { nome: "APIs REST e SOAP", texto: "Conhecimento prático e acadêmico." },
       { nome: "Webhooks e payloads", texto: "JSON e XML." },
       { nome: "iPaaS", texto: "Introdução à plataforma Digibee." },
-      { nome: "SAP GUI Scripting", texto: "Automação do SAP com Excel VBA." }
+      { nome: "SAP GUI Scripting", texto: "Em estudo: automação do SAP com Excel VBA (curso concluído)." }
     ]},
     { grupo: "Programação", itens: [
       { nome: "Java", texto: "Orientação a objetos e lógica estruturada." },
-      { nome: "Python", texto: "Scripts e automações." },
+      { nome: "Python", texto: "Curso concluído: banco de dados, ETL e automação web." },
       { nome: "C# / .NET", texto: "Base de desenvolvimento." },
       { nome: "SQL", texto: "Noções de bancos de dados." },
       { nome: "Git e GitHub", texto: "Controle de versão." },
@@ -1091,7 +1092,7 @@ window.PORTFOLIO = {
     { nome: "Power BI", estado: "aplicando" },
     { nome: "Power Automate", estado: "aplicando" },
     { nome: "IA Generativa", estado: "aplicando" },
-    { nome: "SAP GUI Scripting", estado: "aplicando" },
+    { nome: "SAP GUI Scripting", estado: "estudando" },
     { nome: "Power Query", estado: "aplicando" },
     { nome: "APIs REST", estado: "praticando" },
     { nome: "Make", estado: "estudando" },
